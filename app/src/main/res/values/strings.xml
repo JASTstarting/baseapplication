@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">BaseApplication</string>
+
+    <string name="title_tic_tac_toe">Крестики-Нолики</string>
+    <string name="game_mode">Режим игры:</string>
+    <string name="mode_two_players">Два игрока</string>
+    <string name="mode_computer">Игра с компьютером</string>
+    <string name="hint_player_one">Имя первого игрока</string>
+    <string name="hint_player_two">Имя второго игрока</string>
+    <string name="difficulty_level">Уровень сложности:</string>
+    <string name="easy_mode">Лёгкий</string>
+    <string name="hard_mode">Сложный</string>
+    <string name="start_game">Начать игру</string>
+
+    <string name="player_one_default">Игрок 1</string>
+    <string name="player_two_default">Игрок 2</string>
+    <string name="default_score">0</string>
+    <string name="cell_description">Клетка игрового поля</string>
+    <string name="icon_x_description">Крестик</string>
+    <string name="icon_o_description">Нолик</string>
+
+    <string name="play_again">Начать сначала</string>
+    <string name="finish_game">Закончить игру</string>
+
+    <string name="enter_player_name">Enter Player Name</string>
+    <string name="enter_player_one_name">Enter Player One Name</string>
+    <string name="enter_player_two_name">Enter Player Two Name</string>
+    <string name="enter_first_player_name">Введите имя первого игрока</string>
+    <string name="enter_second_player_name">Введите имя второго игрока</string>
+
+    <string name="player_wins">%1$s победил!</string>
+    <string name="draw">Ничья!</string>
+    <string name="computer_name">Компьютер</string>
+</resources>
